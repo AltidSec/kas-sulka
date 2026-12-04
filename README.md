@@ -1,5 +1,9 @@
 # kas Sulka
 
+**The Scarthgap branch of Sulka is deprecated and receives no further updates.**
+Move to the `wrynose` branch, which follows the current Yocto LTS release.
+See [Supported Yocto Versions](https://altidsec.com/sulka/documentation/about.html#supported-yocto-versions).
+
 Sulka is a Yocto Linux distribution that focuses on security hardening.
 This repository is the top level of the project: it holds the kas configuration that pulls the Sulka meta-layers and their dependencies together into a buildable image.
 
