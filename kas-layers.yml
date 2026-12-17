@@ -38,13 +38,13 @@ repos:
     commit: ef0d22f21910a0c30c967eeb17d8f209806e2d81
   meta-sulka-distro:
     url: https://codeberg.org/AltidSec/meta-sulka-distro.git
-    tag: 1.1.0
-    commit: db75ad531ce372ade099e18f642b66d41e3ae2e1
+    tag: 1.2.0
+    commit: afe50e80ba307f8ce375ecbcf14a807023ca559c
   meta-sulka-kernel:
     url: https://codeberg.org/AltidSec/meta-sulka-kernel.git
-    tag: 1.1.0
-    commit: 12a3c439dafba83b23ceca5fb7deb2292e8db2ef
+    tag: 1.2.0
+    commit: 4d919a8fca4fb3edf290b5c44ea586df7af359e9
   meta-sulka-bsp:
     url: https://codeberg.org/AltidSec/meta-sulka-bsp.git
-    tag: 1.1.0
-    commit: 960239227461d2c2b19387ca8d45a3c3e46d1940
+    tag: 1.2.0
+    commit: 1ddb271bdad233c110cb47cba6f7e57cf94eaee9
